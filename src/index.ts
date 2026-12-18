@@ -15,6 +15,10 @@ app.event("member_joined_channel", async ({event, say}) => {
     }
 });
 
+app.message(/secret word/i, async ({ say }) => {
+    await say("A secret word has been detected! Congratulations! It doesn't get you anything, but you're probably happy about it now—and that was the whole point...");
+});
+
 await app.start(process.env.PORT || 3000);
 
 app.logger.info('Your Slack bot is running!');
