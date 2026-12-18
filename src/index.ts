@@ -19,6 +19,10 @@ app.message(/secret word/i, async ({ say }) => {
     await say("A secret word has been detected! Congratulations! It doesn't get you anything, but you're probably happy about it now—and that was the whole point...");
 });
 
+app.command("/greet-me", async ({ command, ack, respond }) => {
+    await ack();
+    await respond(`Cześć <@${command.user_id}>!`);
+});
 await app.start(process.env.PORT || 3000);
 
 app.logger.info('Your Slack bot is running!');
