@@ -11,7 +11,7 @@ const app = new App({
 (async () => {
 app.event("member_joined_channel", async ({event, say}) => {
     if (event.channel === process.env.CHANNEL_ID) {
-        await say(`<@${event.user}>`)
+        await say(`Hi <@${event.user}>! Nice to see you on my channel!!!`)
     }
 });
 
