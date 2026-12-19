@@ -1,6 +1,15 @@
 # SlackBot-Welcomepheus
 Welcome Slack Bot hosted at Hack Club Nest
 
+## Slack test channel
+You can add this bot to your own channel:
+
+https://hackclub.slack.com/marketplace/A0CTHLFBG23-welcomepheus?settings=1
+
+ but here is my slack channel where I tested this bot: 
+ 
+ https://hackclub.enterprise.slack.com/archives/C0CTHUP48NB
+
 ## 2 Additional fetures
 ### 1. Listening to messages - It checks to see if anyone has typed the secret word
 ### 2. Listening & responding to commands - It have custom slash command /greet-me
