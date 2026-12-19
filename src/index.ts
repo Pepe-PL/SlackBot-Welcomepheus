@@ -21,7 +21,7 @@ app.message(/secret word/i, async ({ say }) => {
 
 app.command("/greet-me", async ({ command, ack, respond }) => {
     await ack();
-    await respond(`Cześć <@${command.user_id}>!`);
+    await respond(`Hi <@${command.user_id}>!`);
 });
 await app.start(process.env.PORT || 3000);
 
