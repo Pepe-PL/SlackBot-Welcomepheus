@@ -27,24 +27,24 @@ Overall, this project was created for Day 4 of the YSWS Advent Challenge, but I 
 
 ### Requirements
 - Node.js and npm
-- Slack
+- Slack App
 
 ### Run locally
 1. Install dependencies:
-    `npm ci`
+   - `npm ci`
 2. Create a `.env` file in the project root and set:
    - `SLACK_BOT_TOKEN`
    - `SLACK_SIGNING_SECRET`
    - `CHANNEL_ID`
    - `PORT` (optional; defaults to `3000`)
 3. Start the development server:
-   `npm run dev
+- `npm run dev
 
 The bot runs an HTTP server. To receive Slack events and slash commands while developing locally, expose the local server using a tunnel and set the Slack app’s request URLs to the tunnel URL ending in `/slack/events`.
 
 Use `npm run typecheck`, `npm run lint`, or `npm run build` to check the project.
 
-Do not commit `.env` or share its secrets. It would be best to include it in .gitignore.
+Do not commit `.env` or share its secrets. It would be best to include it in `.gitignore`.
 
 ---
 
